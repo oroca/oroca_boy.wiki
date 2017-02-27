@@ -4,3 +4,9 @@
 
 ###### [[부품|부품]]
  - [그래픽LCD](https://github.com/oroca/oroca_boy/wiki/%EB%B6%80%ED%92%88#%EA%B7%B8%EB%9E%98%ED%94%BDlcd)
+
+###### [[조립|조립]]
+
+###### [[소프트웨어|소프트웨어]]
+
+
