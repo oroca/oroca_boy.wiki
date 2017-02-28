@@ -1,9 +1,9 @@
 ###### Intro
- - [Overview](Home.md)
+ - [Overview](https://github.com/oroca/oroca_boy/wiki/Home)
 
 
 ###### Getting Started
- - [Select Parts](Select_Parts.md)
+ - [Select Parts](https://github.com/oroca/oroca_boy/wiki/Select_Parts)
  - H/W Assembly
  - S/W Upload
  - How to play
