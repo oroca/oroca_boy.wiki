@@ -1,9 +1,11 @@
+#Parts List for DIY
+***
+
 OROCABOY에 사용하기 위해 검토 중인 부품들이다. 
 
+## 그래픽LCD
 
-# 그래픽LCD
-
-## 1.8인치 TFT LCD
+### 1.8인치 TFT LCD
 
 구분|내용
 ---|---
@@ -14,7 +16,7 @@ OROCABOY에 사용하기 위해 검토 중인 부품들이다.
 사진 | ![](http://vctec.co.kr/web/product/big/201602/8605_shop1_936649.jpg)
 
 
-## 1.44인치 TFT LCD
+### 1.44인치 TFT LCD
 
 구분|내용
 ---|---
