@@ -1,13 +1,10 @@
 #Parts List for DIY
 ***
 
-OROCABOY에 사용하기 위해 검토 중인 부품들이다. 
+## 주요부품
 
-
-## Contents
-
- - [그래픽LCD](#그래픽lcd)
- - [MCU 보드](#mcu-보드)
+ - [[Graphic LCD]]
+ - [[MCU Board]]
 
 
 
