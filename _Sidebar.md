@@ -9,7 +9,7 @@
  - How to play
 
 ###### Develop
- - Develop Environment
+ - [[Develop Environment]]
  - API
 
 
