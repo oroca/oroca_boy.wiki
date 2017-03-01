@@ -7,5 +7,6 @@
  - [[Install OpenOCD]]
  - [[Install STLink/V2]]
  - [[Install Eclipse]]
+ - [[Build Source Code]]
 
 
