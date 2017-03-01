@@ -1,1 +1,4 @@
-dd
+
+ - [Install GNU ARM GCC]
+ - [Install OpenOCD]
+ - [Install Eclipse]
