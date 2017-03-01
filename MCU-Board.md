@@ -1,0 +1,10 @@
+## MCU 보드 
+
+### NUCLEO-L432KC
+
+![](http://www.st.com/content/ccc/fragment/product_related/rpn_information/board_photo/group0/4a/65/08/ad/7e/5b/41/1a/ulp_nucleo-32-qfn32/files/ulp_nucleo-32-qfn32.jpg/_jcr_content/translations/en.ulp_nucleo-32-qfn32.jpg)
+
+구매링크 : http://icbanq.co.kr/P007410044/S
+
+제품소개 : http://www.st.com/content/st_com/en/products/evaluation-tools/product-evaluation-tools/mcu-eval-tools/stm32-mcu-eval-tools/stm32-mcu-nucleo/nucleo-l432kc.html
+
