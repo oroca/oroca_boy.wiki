@@ -8,3 +8,6 @@
 
 제품소개 : http://www.st.com/content/st_com/en/products/evaluation-tools/product-evaluation-tools/mcu-eval-tools/stm32-mcu-eval-tools/stm32-mcu-nucleo/nucleo-l432kc.html
 
+핀맵 : https://developer.mbed.org/media/uploads/svastm/nucleo32_revc_l432kc_mbed_pinout_v3_.png
+
+데이터쉬트 : 
