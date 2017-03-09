@@ -18,3 +18,4 @@ Nucleo보드를 PC에 연결하고 장치관리자를 확인하면 드라이버�
 
 ![](https://github.com/oroca/oroca_boy/blob/master/images-wiki/stlink_3.png?raw=true)
 
+![](https://github.com/oroca/oroca_boy/blob/master/images-wiki/stlink_4.png?raw=true)
