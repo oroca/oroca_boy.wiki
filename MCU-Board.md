@@ -11,3 +11,7 @@
 핀맵 : ![](https://developer.mbed.org/media/uploads/svastm/nucleo32_revc_l432kc_mbed_pinout_v3_.png)
 
 데이터쉬트 : [http://www.st.com/content/ccc/resource/technical/document/datasheet/24/01/9f/59/f0/83/47/fc/DM00257205.pdf/files/DM00257205.pdf/jcr:content/translations/en.DM00257205.pdf](http://www.st.com/content/ccc/resource/technical/document/datasheet/24/01/9f/59/f0/83/47/fc/DM00257205.pdf/files/DM00257205.pdf/jcr:content/translations/en.DM00257205.pdf)
+
+
+레퍼런스메뉴얼 : 
+[http://www.st.com/resource/en/reference_manual/dm00151935.pdf](http://www.st.com/resource/en/reference_manual/dm00151935.pdf)
