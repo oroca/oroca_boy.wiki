@@ -15,3 +15,15 @@
 
 레퍼런스메뉴얼 : 
 [http://www.st.com/resource/en/reference_manual/dm00151935.pdf](http://www.st.com/resource/en/reference_manual/dm00151935.pdf)
+
+
+LCD 연결 핀 
+
+|보드   | LCD   |
+|---|---|
+|D13 | CLK   |
+|D11 | SDI  |
+|D10 | RS  |
+|D6 | RST  |
+|D9 | CS  |
+|3.3V | LED  |
