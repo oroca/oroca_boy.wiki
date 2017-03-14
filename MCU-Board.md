@@ -26,7 +26,7 @@
 |D10 | RS  |
 |D6 | RST  |
 |D9 | CS  |
-|5V | LED  |
+|3.3V | LED  |
 |5V | VCC  |
 
 ![](http://www.smartarduino.com/upfiles/card/resize_1440121738.jpg)
