@@ -17,7 +17,7 @@
 [http://www.st.com/resource/en/reference_manual/dm00151935.pdf](http://www.st.com/resource/en/reference_manual/dm00151935.pdf)
 
 
-LCD 연결 핀 
+1.44inch LCD 연결 핀 
 
 |보드   | LCD   |
 |---|---|
@@ -27,3 +27,5 @@ LCD 연결 핀
 |D6 | RST  |
 |D9 | CS  |
 |3.3V | LED  |
+
+![](http://www.smartarduino.com/upfiles/card/resize_1440121738.jpg)
