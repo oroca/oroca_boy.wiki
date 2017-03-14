@@ -11,6 +11,7 @@
  - [[Install OpenOCD]]
  - [[Install STLink/V2]]
  - [[Install Eclipse]]
+ - [[Setup OpenOCD]]
  - [[Build Project]]
 
 
