@@ -10,7 +10,7 @@ $ cd YOUR_DIRECTORY
 ~~~
 <br>
 
-2 . Download OpenOcd from [GitHub Release](https://github.com/gnuarmeclipse/openocd/releases)
+2 . Download OpenOCD from [GitHub Release](https://github.com/gnuarmeclipse/openocd/releases)
 -
 ~~~c
 $ wget https://github.com/gnuarmeclipse/openocd/releases/download/gae-0.10.0-20170124/gnuarmeclipse-openocd-debian64-0.10.0-201701241841.tgz
