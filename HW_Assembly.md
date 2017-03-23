@@ -31,6 +31,7 @@ BUTTON
 -
 
  - 모든 버튼 Pull-Up 회로 구성 
+
 	-- STM32L432KC : most 5 V-tolerant I/O
  
 |보드   | Button   |
