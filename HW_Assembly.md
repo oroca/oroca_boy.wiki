@@ -10,7 +10,7 @@ Board PIN MAP
 
 LCD
 -
-####1.44inch LCD 연결 핀 
+#### 1.44inch LCD 연결 핀 
 
 |보드   | LCD   |
 |:---:|:---:|
