@@ -8,7 +8,7 @@
 
 ### Windows
  - [[Install GNU ARM GCC]]
- - [[Install OpenOCD]](InstallOpenOCD)
+ - [[Install OpenOCD]]
  - [[Install STLink/V2]]
  - [[Install Eclipse]]
  - [[Setup OpenOCD]]
