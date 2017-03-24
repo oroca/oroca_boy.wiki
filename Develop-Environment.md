@@ -11,7 +11,7 @@
  - [[Install Eclipse]]
  - [[Install OpenOCD]]
  - [[Setup OpenOCD]]
- - [[Install STLink/V2 Driver for Windows]]
+ - [[Install STLink/V2]]
  - [[Build Project]]
 
 
