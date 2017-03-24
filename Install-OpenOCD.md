@@ -60,11 +60,8 @@ ex) sudo tar -xf stlink_udev_rule.tar.tar.bz2 -C /etc/udev/rules.d
 [OpenOCD v0.10.0 Downlaod](https://github.com/gnuarmeclipse/openocd/releases/tag/gae-0.10.0-20170124)
 
 실행파일(.exe)로 설치하든, 압축해제 하든 상관 없습니다.
-저는 압축해제를 하겠습니다.
 
-압축을 해제해서 자신이 원하는 위치에 옮겨 둡니다.
-tools 라는 폴더를 만들어서 보관해도 됩니다.
-저의 경우는 그냥 Eclipse 안에 넣어두었습니다.
+저의 경우는 압축해제하여 Eclipse 폴더 안에 OpenOCD라는 폴더로 넣어 두었습니다.
 
 ![Install OpenOCD](https://github.com/oroca/oroca_boy/blob/master/images-wiki/Install_OpenOCD.png?raw=true)
 
