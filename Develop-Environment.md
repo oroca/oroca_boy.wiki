@@ -7,11 +7,17 @@
 
 
 ### Windows
- - [[Install GNU ARM GCC]]
+ - [[Install GNU ARM]] 
  - [[Install OpenOCD]]
+ - [[Install Eclipse]]
+ - [[Setup OpenOCD]]
  - [[Install STLink/V2]]
+ - [[Build Project]]
+
+### Linux
+ - [[Install GNU ARM]]
+ - [[Install OpenOCD]]
  - [[Install Eclipse]]
  - [[Setup OpenOCD]]
  - [[Build Project]]
-
 
