@@ -7,7 +7,7 @@ Linux
 -
 [GNU ARM ToolChain 5.4 2016q2  Download](https://launchpad.net/gcc-arm-embedded/5.0/5-2016-q2-update)
 
-#### 1. 위 URL에서 다운로드
+### 1. 위 URL에서 다운로드
 예시)
 ~~~c
 $ mkdir ~/tools
@@ -15,7 +15,9 @@ $ wget https://launchpad.net/gcc-arm-embedded/5.0/5-2016-q2-update/+download/gcc
 $ tar -xjvf gcc-arm-none-eabi-5_4-2016q2-20160622-linux.tar.bz2
 ~~~
 
-#### 2. PATH 추가
+<br>
+
+### 2. PATH 추가
  - .bashrc 에디터로 열기
  - 제일 하단에 Path 경로 추가
  - .bashrc reload(변경내용 적용)
@@ -27,7 +29,7 @@ $ gedit ~/.bashrc
 $ source ~/.bashrc
 ~~~
 
-<br>
+<br></br>
 
 ***
 
