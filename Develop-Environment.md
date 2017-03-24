@@ -8,10 +8,10 @@
 
 ### Windows & Linux
  - [[Install GNU ARM]] 
- - [[Install OpenOCD]]
  - [[Install Eclipse]]
+ - [[Install OpenOCD]]
  - [[Setup OpenOCD]]
- - [[Install STLink/V2]]
+ - [[Install STLink/V2 Driver for Windows]]
  - [[Build Project]]
 
 
