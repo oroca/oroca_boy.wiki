@@ -17,7 +17,7 @@ $ tar -xjvf gcc-arm-none-eabi-5_4-2016q2-20160622-linux.tar.bz2
 
 <br>
 
-### 2. PATH 추가
+### 2. PATH 추가 (Optional)
  - .bashrc 에디터로 열기
  - 제일 하단에 Path 경로 추가
  - .bashrc reload(변경내용 적용)
