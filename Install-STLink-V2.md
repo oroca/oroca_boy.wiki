@@ -1,4 +1,6 @@
 
+For Only Windows
+-
 
 st.com에서 STLINK 드라이버를 다운로드한다.
 
