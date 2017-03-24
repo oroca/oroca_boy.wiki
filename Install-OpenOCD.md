@@ -60,8 +60,10 @@ etc . More Detail
 [http://gnuarmeclipse.github.io/openocd/](http://gnuarmeclipse.github.io/openocd/)
 
 <br>
+
 ***
-<br>
+
+</br>
 
 ## Windows
 
