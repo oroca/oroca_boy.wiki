@@ -34,7 +34,7 @@ ex) sudo cp openocd/0.10.0-201701241841/contrib/60-openocd.rules /etc/udev/rules
 [more detail](http://gnuarmeclipse.github.io/openocd/install/)
 
 #### 6 . Add ST-LINK Rule
- - Download ST-LINK v2 Rules File
+ - [Download ST-LINK v2 Rules File](http://www.openstm32.org/dl160)
  - Add it to /etc/udev/rules.d
 ~~~c
 $ sudo tar -xf (ST-LINK v2 Rules Achive FIle) -C /etc/udev/rules.d
