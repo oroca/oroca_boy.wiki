@@ -115,6 +115,7 @@ Main 소스파일은 어디에 있나요?
  - 그리고 main()함수와 loop()함수의 정의는 각 게임의 소스파일에 정의되어 있습니다.
 
 프로젝트폴더/src/sketch/arduboy/(games)/(games).cpp
+
 ex) BLBA_AB/BLBA_AB.cpp
 
 
