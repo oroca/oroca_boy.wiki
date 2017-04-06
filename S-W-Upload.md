@@ -104,11 +104,11 @@ Main 소스파일은 어디에 있나요?
 -
  - Main 소스파일은 아래에 위치하고 있습니다. 
 
-프로젝트폴더/src/arduino/variants/main.cpp
+프로젝트폴더/src/arduino/variants/orocaboy/[main.cpp](https://github.com/oroca/oroca_boy/blob/master/firmware/orocaboy_fw/src/arduino/variants/orocaboy/main.cpp)
 
  - main() 함수와 loop() 함수는 아래의 헤더파일에서 Extern 선언되어 있죠
 
-프로젝트폴더/src/arduino/cores/arduino.h
+프로젝트폴더/src/arduino/cores/arduino/[arduino.h](https://github.com/oroca/oroca_boy/blob/master/firmware/orocaboy_fw/src/arduino/cores/arduino/Arduino.h)
 
 ![](https://github.com/oroca/oroca_boy/blob/master/images-wiki/Extern_declare.png?raw=true)
 
