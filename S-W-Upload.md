@@ -103,13 +103,17 @@ Eclipse에 프로젝트 Import 하기
 Main 소스파일은 어디에 있나요?
 -
  - Main 소스파일은 아래에 위치하고 있습니다. 
+
 프로젝트폴더/src/arduino/variants/main.cpp
 
  - main() 함수와 loop() 함수는 아래의 헤더파일에서 Extern 선언되어 있죠
+
 프로젝트폴더/src/arduino/cores/arduino.h
+
 ![](https://github.com/oroca/oroca_boy/blob/master/images-wiki/Extern_declare.png?raw=true)
 
  - 그리고 main()함수와 loop()함수의 정의는 각 게임의 소스파일에 정의되어 있습니다.
+
 프로젝트폴더/src/sketch/arduboy/(games)/(games).cpp
 ex) BLBA_AB/BLBA_AB.cpp
 
